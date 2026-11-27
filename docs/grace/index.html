@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8" />
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+<meta name='viewport' content='width=device-width, initial-scale=1.0' />
+<meta http-equiv='X-UA-Compatible' content='IE=edge' />
+<link rel="profile" href="https://gmpg.org/xfn/11" />
+<title>Grace | Ralph Patrick</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel="alternate" type="application/rss+xml" title="Ralph Patrick &raquo; Feed" href="https://thecelticcompass.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Ralph Patrick &raquo; Comments Feed" href="https://thecelticcompass.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thecelticcompass.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthecelticcompass.com%2Fgrace%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thecelticcompass.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthecelticcompass.com%2Fgrace%2F&#038;format=xml" />
+<link rel="preload" href="https://thecelticcompass.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://thecelticcompass.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://thecelticcompass.com/wp-includes/blocks/paragraph/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--fl-heading-text: #333333;--wp--preset--color--fl-body-bg: #f2f2f2;--wp--preset--color--fl-body-text: #444444;--wp--preset--color--fl-accent: #2d452f;--wp--preset--color--fl-accent-hover: #2d452f;--wp--preset--color--fl-topbar-bg: #ffffff;--wp--preset--color--fl-topbar-text: #757575;--wp--preset--color--fl-topbar-link: #2b7bb9;--wp--preset--color--fl-topbar-hover: #2b7bb9;--wp--preset--color--fl-header-bg: #ffffff;--wp--preset--color--fl-header-text: #333333;--wp--preset--color--fl-header-link: #333333;--wp--preset--color--fl-header-hover: #333333;--wp--preset--color--fl-nav-bg: #ffffff;--wp--preset--color--fl-nav-link: #757575;--wp--preset--color--fl-nav-hover: #2b7bb9;--wp--preset--color--fl-content-bg: #ffffff;--wp--preset--color--fl-footer-widgets-bg: #ffffff;--wp--preset--color--fl-footer-widgets-text: #757575;--wp--preset--color--fl-footer-widgets-link: #2b7bb9;--wp--preset--color--fl-footer-widgets-hover: #2b7bb9;--wp--preset--color--fl-footer-bg: #ffffff;--wp--preset--color--fl-footer-text: #757575;--wp--preset--color--fl-footer-link: #2b7bb9;--wp--preset--color--fl-footer-hover: #2b7bb9;--wp--preset--color--cc-green: #2d452f;--wp--preset--color--cc-black: #231f20;--wp--preset--color--cc-gray: #919692;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-fl-heading-text-color{color: var(--wp--preset--color--fl-heading-text) !important;}.has-fl-body-bg-color{color: var(--wp--preset--color--fl-body-bg) !important;}.has-fl-body-text-color{color: var(--wp--preset--color--fl-body-text) !important;}.has-fl-accent-color{color: var(--wp--preset--color--fl-accent) !important;}.has-fl-accent-hover-color{color: var(--wp--preset--color--fl-accent-hover) !important;}.has-fl-topbar-bg-color{color: var(--wp--preset--color--fl-topbar-bg) !important;}.has-fl-topbar-text-color{color: var(--wp--preset--color--fl-topbar-text) !important;}.has-fl-topbar-link-color{color: var(--wp--preset--color--fl-topbar-link) !important;}.has-fl-topbar-hover-color{color: var(--wp--preset--color--fl-topbar-hover) !important;}.has-fl-header-bg-color{color: var(--wp--preset--color--fl-header-bg) !important;}.has-fl-header-text-color{color: var(--wp--preset--color--fl-header-text) !important;}.has-fl-header-link-color{color: var(--wp--preset--color--fl-header-link) !important;}.has-fl-header-hover-color{color: var(--wp--preset--color--fl-header-hover) !important;}.has-fl-nav-bg-color{color: var(--wp--preset--color--fl-nav-bg) !important;}.has-fl-nav-link-color{color: var(--wp--preset--color--fl-nav-link) !important;}.has-fl-nav-hover-color{color: var(--wp--preset--color--fl-nav-hover) !important;}.has-fl-content-bg-color{color: var(--wp--preset--color--fl-content-bg) !important;}.has-fl-footer-widgets-bg-color{color: var(--wp--preset--color--fl-footer-widgets-bg) !important;}.has-fl-footer-widgets-text-color{color: var(--wp--preset--color--fl-footer-widgets-text) !important;}.has-fl-footer-widgets-link-color{color: var(--wp--preset--color--fl-footer-widgets-link) !important;}.has-fl-footer-widgets-hover-color{color: var(--wp--preset--color--fl-footer-widgets-hover) !important;}.has-fl-footer-bg-color{color: var(--wp--preset--color--fl-footer-bg) !important;}.has-fl-footer-text-color{color: var(--wp--preset--color--fl-footer-text) !important;}.has-fl-footer-link-color{color: var(--wp--preset--color--fl-footer-link) !important;}.has-fl-footer-hover-color{color: var(--wp--preset--color--fl-footer-hover) !important;}.has-cc-green-color{color: var(--wp--preset--color--cc-green) !important;}.has-cc-black-color{color: var(--wp--preset--color--cc-black) !important;}.has-cc-gray-color{color: var(--wp--preset--color--cc-gray) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-fl-heading-text-background-color{background-color: var(--wp--preset--color--fl-heading-text) !important;}.has-fl-body-bg-background-color{background-color: var(--wp--preset--color--fl-body-bg) !important;}.has-fl-body-text-background-color{background-color: var(--wp--preset--color--fl-body-text) !important;}.has-fl-accent-background-color{background-color: var(--wp--preset--color--fl-accent) !important;}.has-fl-accent-hover-background-color{background-color: var(--wp--preset--color--fl-accent-hover) !important;}.has-fl-topbar-bg-background-color{background-color: var(--wp--preset--color--fl-topbar-bg) !important;}.has-fl-topbar-text-background-color{background-color: var(--wp--preset--color--fl-topbar-text) !important;}.has-fl-topbar-link-background-color{background-color: var(--wp--preset--color--fl-topbar-link) !important;}.has-fl-topbar-hover-background-color{background-color: var(--wp--preset--color--fl-topbar-hover) !important;}.has-fl-header-bg-background-color{background-color: var(--wp--preset--color--fl-header-bg) !important;}.has-fl-header-text-background-color{background-color: var(--wp--preset--color--fl-header-text) !important;}.has-fl-header-link-background-color{background-color: var(--wp--preset--color--fl-header-link) !important;}.has-fl-header-hover-background-color{background-color: var(--wp--preset--color--fl-header-hover) !important;}.has-fl-nav-bg-background-color{background-color: var(--wp--preset--color--fl-nav-bg) !important;}.has-fl-nav-link-background-color{background-color: var(--wp--preset--color--fl-nav-link) !important;}.has-fl-nav-hover-background-color{background-color: var(--wp--preset--color--fl-nav-hover) !important;}.has-fl-content-bg-background-color{background-color: var(--wp--preset--color--fl-content-bg) !important;}.has-fl-footer-widgets-bg-background-color{background-color: var(--wp--preset--color--fl-footer-widgets-bg) !important;}.has-fl-footer-widgets-text-background-color{background-color: var(--wp--preset--color--fl-footer-widgets-text) !important;}.has-fl-footer-widgets-link-background-color{background-color: var(--wp--preset--color--fl-footer-widgets-link) !important;}.has-fl-footer-widgets-hover-background-color{background-color: var(--wp--preset--color--fl-footer-widgets-hover) !important;}.has-fl-footer-bg-background-color{background-color: var(--wp--preset--color--fl-footer-bg) !important;}.has-fl-footer-text-background-color{background-color: var(--wp--preset--color--fl-footer-text) !important;}.has-fl-footer-link-background-color{background-color: var(--wp--preset--color--fl-footer-link) !important;}.has-fl-footer-hover-background-color{background-color: var(--wp--preset--color--fl-footer-hover) !important;}.has-cc-green-background-color{background-color: var(--wp--preset--color--cc-green) !important;}.has-cc-black-background-color{background-color: var(--wp--preset--color--cc-black) !important;}.has-cc-gray-background-color{background-color: var(--wp--preset--color--cc-gray) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-fl-heading-text-border-color{border-color: var(--wp--preset--color--fl-heading-text) !important;}.has-fl-body-bg-border-color{border-color: var(--wp--preset--color--fl-body-bg) !important;}.has-fl-body-text-border-color{border-color: var(--wp--preset--color--fl-body-text) !important;}.has-fl-accent-border-color{border-color: var(--wp--preset--color--fl-accent) !important;}.has-fl-accent-hover-border-color{border-color: var(--wp--preset--color--fl-accent-hover) !important;}.has-fl-topbar-bg-border-color{border-color: var(--wp--preset--color--fl-topbar-bg) !important;}.has-fl-topbar-text-border-color{border-color: var(--wp--preset--color--fl-topbar-text) !important;}.has-fl-topbar-link-border-color{border-color: var(--wp--preset--color--fl-topbar-link) !important;}.has-fl-topbar-hover-border-color{border-color: var(--wp--preset--color--fl-topbar-hover) !important;}.has-fl-header-bg-border-color{border-color: var(--wp--preset--color--fl-header-bg) !important;}.has-fl-header-text-border-color{border-color: var(--wp--preset--color--fl-header-text) !important;}.has-fl-header-link-border-color{border-color: var(--wp--preset--color--fl-header-link) !important;}.has-fl-header-hover-border-color{border-color: var(--wp--preset--color--fl-header-hover) !important;}.has-fl-nav-bg-border-color{border-color: var(--wp--preset--color--fl-nav-bg) !important;}.has-fl-nav-link-border-color{border-color: var(--wp--preset--color--fl-nav-link) !important;}.has-fl-nav-hover-border-color{border-color: var(--wp--preset--color--fl-nav-hover) !important;}.has-fl-content-bg-border-color{border-color: var(--wp--preset--color--fl-content-bg) !important;}.has-fl-footer-widgets-bg-border-color{border-color: var(--wp--preset--color--fl-footer-widgets-bg) !important;}.has-fl-footer-widgets-text-border-color{border-color: var(--wp--preset--color--fl-footer-widgets-text) !important;}.has-fl-footer-widgets-link-border-color{border-color: var(--wp--preset--color--fl-footer-widgets-link) !important;}.has-fl-footer-widgets-hover-border-color{border-color: var(--wp--preset--color--fl-footer-widgets-hover) !important;}.has-fl-footer-bg-border-color{border-color: var(--wp--preset--color--fl-footer-bg) !important;}.has-fl-footer-text-border-color{border-color: var(--wp--preset--color--fl-footer-text) !important;}.has-fl-footer-link-border-color{border-color: var(--wp--preset--color--fl-footer-link) !important;}.has-fl-footer-hover-border-color{border-color: var(--wp--preset--color--fl-footer-hover) !important;}.has-cc-green-border-color{border-color: var(--wp--preset--color--cc-green) !important;}.has-cc-black-border-color{border-color: var(--wp--preset--color--cc-black) !important;}.has-cc-gray-border-color{border-color: var(--wp--preset--color--cc-gray) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='font-awesome-5-css' href='https://thecelticcompass.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/css/all.min.css' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://thecelticcompass.com/wp-content/plugins/bb-plugin/fonts/fontawesome/7.2.0/css/v4-shims.min.css' media='all' />
+<link rel='stylesheet' id='fl-builder-layout-bundle-9cba814afc3d21555b251a0ea3f3a01f-css' href='https://thecelticcompass.com/wp-content/uploads/sites/252/bb-plugin/cache/9cba814afc3d21555b251a0ea3f3a01f-layout-bundle.css' media='all' />
+<link rel='stylesheet' id='jquery-magnificpopup-css' href='https://thecelticcompass.com/wp-content/plugins/bb-plugin/css/jquery.magnificpopup.min.css' media='all' />
+<link rel='stylesheet' id='bootstrap-4-css' href='https://thecelticcompass.com/wp-content/themes/bb-theme/css/bootstrap-4.min.css' media='all' />
+<link rel='stylesheet' id='fl-automator-skin-css' href='https://thecelticcompass.com/wp-content/uploads/sites/252/bb-theme/skin-6abc3d292b79c.css' media='all' />
+<link rel='stylesheet' id='fl-child-theme-css' href='https://thecelticcompass.com/wp-content/themes/business-child/style.css' media='all' />
+<link rel='stylesheet' id='pp-animate-css' href='https://thecelticcompass.com/wp-content/plugins/bbpowerpack/assets/css/animate.min.css' media='all' />
+<script id="jquery-core-js" src="https://thecelticcompass.com/wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="https://thecelticcompass.com/wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<link rel="https://api.w.org/" href="https://thecelticcompass.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://thecelticcompass.com/wp-json/wp/v2/posts/11150" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://thecelticcompass.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://thecelticcompass.com/?p=11150' />
+		<script>
+			var bb_powerpack = {
+				version: '2.42.2',
+				getAjaxUrl: function() { return atob( 'aHR0cHM6Ly90aGVjZWx0aWNjb21wYXNzLmNvbS93cC1hZG1pbi9hZG1pbi1hamF4LnBocA==' ); },
+				callback: function() {},
+				mapMarkerData: {},
+				post_id: '11150',
+				search_term: '',
+				current_page: 'https://l2.myenvisioncloud.com/grace/',
+				conditionals: {
+					is_front_page: false,
+					is_home: false,
+					is_archive: false,
+					current_post_type: '',
+					is_tax: false,
+										is_author: false,
+					current_author: false,
+					is_search: false,
+									}
+			};
+					</script>
+		<style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><!-- SEO meta tags powered by SmartCrawl https://wpmudev.com/project/smartcrawl-wordpress-seo/ -->
+<link rel="canonical" href="https://thecelticcompass.com/grace/" />
+<meta name="description" content="“Of His faithfulness we have all received, and grace upon grace.” &nbsp;John 1:16 “I do not at all understand the mystery of grace—only that it meets us whe ..." />
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Organization","@id":"https:\/\/thecelticcompass.com\/#schema-publishing-organization","url":"https:\/\/thecelticcompass.com","name":"Ralph Patrick"},{"@type":"WebSite","@id":"https:\/\/thecelticcompass.com\/#schema-website","url":"https:\/\/thecelticcompass.com","name":"My Website","encoding":"UTF-8","potentialAction":{"@type":"SearchAction","target":"https:\/\/thecelticcompass.com\/search\/{search_term_string}\/","query-input":"required name=search_term_string"}},{"@type":"Person","@id":"https:\/\/thecelticcompass.com\/author\/rpatrick\/#schema-author","name":"Ralph Patrick","url":"https:\/\/thecelticcompass.com\/author\/rpatrick\/"},{"@type":"WebPage","@id":"https:\/\/thecelticcompass.com\/grace\/#schema-webpage","isPartOf":{"@id":"https:\/\/thecelticcompass.com\/#schema-website"},"publisher":{"@id":"https:\/\/thecelticcompass.com\/#schema-publishing-organization"},"url":"https:\/\/thecelticcompass.com\/grace\/"},{"@type":"Article","mainEntityOfPage":{"@id":"https:\/\/thecelticcompass.com\/grace\/#schema-webpage"},"publisher":{"@id":"https:\/\/thecelticcompass.com\/#schema-publishing-organization"},"dateModified":"2025-08-31T06:59:22","datePublished":"2025-08-31T06:59:22","headline":"Grace | Ralph Patrick","description":"\u201cOf His faithfulness we have all received, and grace upon grace.\u201d &nbsp;John 1:16 \u201cI do not at all understand the mystery of grace\u2014only that it meets us whe ...","name":"Grace","author":{"@id":"https:\/\/thecelticcompass.com\/author\/rpatrick\/#schema-author"}}]}</script>
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://thecelticcompass.com/grace/" />
+<meta property="og:title" content="Grace | Ralph Patrick" />
+<meta property="og:description" content="“Of His faithfulness we have all received, and grace upon grace.”  John 1:16 “I do not at all understand the mystery of grace—only that it meets us whe ..." />
+<meta property="article:published_time" content="2025-08-31T06:59:22" />
+<meta property="article:author" content="Ralph Patrick" />
+<!-- /SEO -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "dkgo7mnotf");
+</script><link rel="icon" href="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/04/cropped-2020_CelticCompass_icon-01-fav-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/04/cropped-2020_CelticCompass_icon-01-fav-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/04/cropped-2020_CelticCompass_icon-01-fav-180x180.png" />
+<meta name="msapplication-TileImage" content="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/04/cropped-2020_CelticCompass_icon-01-fav-270x270.png" />
+</head>
+<body class="wp-singular post-template-default single single-post postid-11150 single-format-standard wp-theme-bb-theme wp-child-theme-business-child fl-builder-2-11-2-1 fl-themer-1-6-1-1 fl-theme-1-7-20 fl-no-js fl-theme-builder-header fl-theme-builder-header-header fl-theme-builder-footer fl-theme-builder-footer-footer-2-2 fl-theme-builder-singular fl-theme-builder-singular-blog-post-page fl-framework-bootstrap-4 fl-preset-default fl-full-width fl-scroll-to-top fl-submenu-indicator has-blocks" itemscope="itemscope" itemtype="https://schema.org/WebPage">
+<a aria-label="Skip to content" class="fl-screen-reader-text" href="#fl-main-content">Skip to content</a><div class="fl-page">
+	<header class="fl-builder-content fl-builder-content-2512 fl-builder-global-templates-locked" data-post-id="2512" data-type="header" data-sticky="0" data-sticky-on="" data-sticky-breakpoint="medium" data-shrink="0" data-overlay="0" data-overlay-bg="transparent" data-shrink-image-height="50px" itemscope="itemscope" itemtype="http://schema.org/WPHeader"><div class="fl-row fl-row-full-width fl-row-bg-color fl-node-5f4ea9d885b36 fl-row-default-height fl-row-align-center" data-node="5f4ea9d885b36">
+	<div class="fl-row-content-wrap">
+		<div class="uabb-row-separator uabb-top-row-separator" >
+</div>
+						<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-5f4ea9d885b2f fl-col-group-equal-height fl-col-group-align-center fl-col-group-custom-width" data-node="5f4ea9d885b2f">
+			<div class="fl-col fl-node-5f4ea9d885b32 fl-col-bg-color fl-col-small fl-col-small-custom-width" data-node="5f4ea9d885b32">
+	<div class="fl-col-content fl-node-content"><div id="headerz" class="fl-module fl-module-pp-image fl-node-uastn0e2d6lh" data-node="uastn0e2d6lh">
+	<div class="fl-module-content fl-node-content">
+		<div class="pp-photo-container">
+	<div class="pp-photo pp-photo-align-center pp-photo-align-responsive-default" itemscope itemtype="http://schema.org/ImageObject">
+		<div class="pp-photo-content">
+			<div class="pp-photo-content-inner">
+								<a href="/celticcompass/" target="_self" itemprop="url">
+									<img loading="lazy" decoding="async" class="pp-photo-img wp-image-10852 size-full" src="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/06/The-Celtic-Compass-Logo_2-lines1.png" alt="The Celtic Compass Logo_2-lines(1)" itemprop="image" height="168" width="500" srcset="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/06/The-Celtic-Compass-Logo_2-lines1.png 500w, https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/06/The-Celtic-Compass-Logo_2-lines1-300x101.png 300w" sizes="auto, (max-width: 500px) 100vw, 500px" title="The Celtic Compass Logo_2-lines(1)"  />
+					<div class="pp-overlay-bg"></div>
+													</a>
+							</div>
+					</div>
+	</div>
+</div>
+	</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-5f4ea9d885b33 fl-col-bg-color fl-col-small-custom-width" data-node="5f4ea9d885b33">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-uabb-advanced-menu fl-node-5f4ea9d885b35" data-node="5f4ea9d885b35">
+	<div class="fl-module-content fl-node-content">
+			<div class="uabb-creative-menu
+	 uabb-creative-menu-accordion-collapse	uabb-menu-default">
+		<div class="uabb-creative-menu-mobile-toggle-container"><div class="uabb-creative-menu-mobile-toggle hamburger" tabindex="0"><div class="uabb-svg-container"><svg title="uabb-menu-toggle" version="1.1" class="hamburger-menu" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" viewBox="0 0 50 50">
+<rect class="uabb-hamburger-menu-top" width="50" height="10"/>
+<rect class="uabb-hamburger-menu-middle" y="20" width="50" height="10"/>
+<rect class="uabb-hamburger-menu-bottom" y="40" width="50" height="10"/>
+</svg>
+</div></div></div>			<div class="uabb-clear"></div>
+					<ul id="menu-celtic-compass" class="menu uabb-creative-menu-horizontal uabb-toggle-arrows"><li id="menu-item-10335" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home uabb-creative-menu uabb-cm-style"><a href="/celticcompass/"><span class="menu-item-text">Home</span></a></li>
+<li id="menu-item-9451" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children uabb-has-submenu uabb-creative-menu uabb-cm-style" aria-haspopup="true"><div class="uabb-has-submenu-container"><a href="/celticcompass/about/"><span class="menu-item-text">About<span class="uabb-menu-toggle"></span></span></a></div>
+<ul class="sub-menu">
+	<li id="menu-item-9450" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/reviews/"><span class="menu-item-text">Reviews</span></a></li>
+</ul>
+</li>
+<li id="menu-item-9445" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/public-speaking/"><span class="menu-item-text">Public Speaking</span></a></li>
+<li id="menu-item-9446" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/spiritual-direction/"><span class="menu-item-text">Spiritual Direction</span></a></li>
+<li id="menu-item-9447" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/cardinal-crossroads/"><span class="menu-item-text">Dementia Consulting</span></a></li>
+<li id="menu-item-9448" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/blog/"><span class="menu-item-text">Blog</span></a></li>
+<li id="menu-item-10940" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/book/"><span class="menu-item-text">Book</span></a></li>
+<li id="menu-item-9449" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/contact/"><span class="menu-item-text">Contact</span></a></li>
+</ul>	</div>
+
+	<div class="uabb-creative-menu-mobile-toggle-container"><div class="uabb-creative-menu-mobile-toggle hamburger" tabindex="0"><div class="uabb-svg-container"><svg title="uabb-menu-toggle" version="1.1" class="hamburger-menu" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink" viewBox="0 0 50 50">
+<rect class="uabb-hamburger-menu-top" width="50" height="10"/>
+<rect class="uabb-hamburger-menu-middle" y="20" width="50" height="10"/>
+<rect class="uabb-hamburger-menu-bottom" y="40" width="50" height="10"/>
+</svg>
+</div></div></div>			<div class="uabb-creative-menu
+			 uabb-creative-menu-accordion-collapse			full-screen">
+				<div class="uabb-clear"></div>
+				<div class="uabb-menu-overlay uabb-overlay-fade"> <div class="uabb-menu-close-btn"></div>						<ul id="menu-celtic-compass-1" class="menu uabb-creative-menu-horizontal uabb-toggle-arrows"><li id="menu-item-10335" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home uabb-creative-menu uabb-cm-style"><a href="/celticcompass/"><span class="menu-item-text">Home</span></a></li>
+<li id="menu-item-9451" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children uabb-has-submenu uabb-creative-menu uabb-cm-style" aria-haspopup="true"><div class="uabb-has-submenu-container"><a href="/celticcompass/about/"><span class="menu-item-text">About<span class="uabb-menu-toggle"></span></span></a></div>
+<ul class="sub-menu">
+	<li id="menu-item-9450" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/reviews/"><span class="menu-item-text">Reviews</span></a></li>
+</ul>
+</li>
+<li id="menu-item-9445" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/public-speaking/"><span class="menu-item-text">Public Speaking</span></a></li>
+<li id="menu-item-9446" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/spiritual-direction/"><span class="menu-item-text">Spiritual Direction</span></a></li>
+<li id="menu-item-9447" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/cardinal-crossroads/"><span class="menu-item-text">Dementia Consulting</span></a></li>
+<li id="menu-item-9448" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/blog/"><span class="menu-item-text">Blog</span></a></li>
+<li id="menu-item-10940" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/book/"><span class="menu-item-text">Book</span></a></li>
+<li id="menu-item-9449" class="menu-item menu-item-type-post_type menu-item-object-page uabb-creative-menu uabb-cm-style"><a href="/celticcompass/contact/"><span class="menu-item-text">Contact</span></a></li>
+</ul>				</div>
+			</div>
+				</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+</header><div class="uabb-js-breakpoint" style="display: none;"></div>	<div id="fl-main-content" class="fl-page-content" itemprop="mainContentOfPage" role="main">
+
+		<div class="fl-builder-content fl-builder-content-10060 fl-builder-global-templates-locked" data-post-id="10060"><div class="fl-row fl-row-fixed-width fl-row-bg-none fl-node-u4dzk3bfyw7l fl-row-default-height fl-row-align-center" data-node="u4dzk3bfyw7l">
+	<div class="fl-row-content-wrap">
+		<div class="uabb-row-separator uabb-top-row-separator" >
+</div>
+						<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-w3zma95rt6bl" data-node="w3zma95rt6bl">
+			<div class="fl-col fl-node-169mgpba8ywq fl-col-bg-color" data-node="169mgpba8ywq">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-heading fl-node-i5rqg9wbudxh" data-node="i5rqg9wbudxh">
+	<div class="fl-module-content fl-node-content">
+		<h2 class="fl-heading">
+			<span class="fl-heading-text">Grace</span>
+	</h2>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-fixed-width fl-row-bg-none fl-node-cvghks3zuq9b fl-row-default-height fl-row-align-center" data-node="cvghks3zuq9b">
+	<div class="fl-row-content-wrap">
+		<div class="uabb-row-separator uabb-top-row-separator" >
+</div>
+						<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-09sxao8f5t4g" data-node="09sxao8f5t4g">
+			<div class="fl-col fl-node-49g7ezok3yaq fl-col-bg-color" data-node="49g7ezok3yaq">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-fl-post-content fl-node-srxwkv30poty" data-node="srxwkv30poty">
+	<div class="fl-module-content fl-node-content">
+		
+<p class="wp-block-paragraph"><em>“Of His faithfulness we have all received, and grace upon grace.” </em>&nbsp;John 1:16</p>
+
+
+
+<p class="wp-block-paragraph"><em>“I do not at all understand the mystery of grace—only that it meets us where we are but does not leave us where it found us.”&nbsp; </em>Anne Lamott</p>
+
+
+
+<p class="wp-block-paragraph">Grace has been foremost in my mind, and my life experience lately.  How about you?</p>
+
+
+
+<p class="wp-block-paragraph">How would you define grace?  Following is my attempt.</p>
+
+
+
+<p class="wp-block-paragraph">Grace is God’s Love in action in the form of mercy, kindness, forgiveness, generosity, and hospitality that is put into practice by everyday people.  Grace is the Loving God with skin on.  Grace is the humility found in humans to love and accept others, not as we want them to be, or think they should be, but as they are, and to do the same for ourselves.  Like us, grace is a precious diamond in the rough.  Grace is believing that God really does love us just as we are and doesn’t demand or command that we try to be something or someone else.  What matters when it comes to Grace is the love of God The Giver, not the actions, attitudes, or aptitude of the receivers.  Loving grace comes disguised in the dirt, the grime, and the grit of our lives and the lives of other people just like us.  And it is quite likely that the very elements of our lives that we consider most shameful and feel most guilty about serve as the receptacles into which gracious love is poured, and from which we pour the same grace and love out upon others.  God’s grace is a gift, not a transaction.  There is nt quid pro quo associated with grace.  It is given without manipulation and void of any expectation.  We don’t have to do something more, give something extra, or become someone else in order to illustrate our worthiness in getting grace, or gratitude in receiving such a loving gift.  Grace is the heavenly cornucopia from whence all the compassion, care and kindness of God commences.  Grace is the headwater from which Christ’s streams of living waters flow.  Grace is the fountain of lovingness from which we are tenderly invited to drink to our hearts content.  Grace is freely poured into the cracked pots that appear as our lives so that we can in turn help to fill the leaking cisterns in the lives of others.  There’s an endless amount of God’s loving grace, so we don’t need to hoard it or be stingy about distributing it.  God’s grace is the gift gained and garnered by Christ and gifted freely and abundantly through The Spirit.  But here’s the thing about grace; at the end of the day, it can’t be adequately described or defined.  Grace, like the love of God in Christ Jesus, must be experienced.</p>
+
+
+
+<p class="wp-block-paragraph">When have you experienced grace?  For yourself? It is perhaps the only effective antidote for guilt.  What guilt has eaten away at you like a cancer, distorting your gaze of God, disrupting your view of yourself, disaffecting your perspective of other people?  </p>
+
+
+
+<p class="wp-block-paragraph">When have you experienced&#8211;and shared&#8211;grace with others?  Granting them the gift that you yourself have been given?  </p>
+
+
+
+<p class="wp-block-paragraph">How do you live in, with, and into grace?</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+	</div>
+</div>
+<div class="fl-module fl-module-separator fl-node-tlsx0bi8v5ad" data-node="tlsx0bi8v5ad">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-separator"></div>
+	</div>
+</div>
+<div class="fl-module fl-module-html fl-node-4m20xczvaw65" data-node="4m20xczvaw65">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-html">
+	Posted in <a href="/celticcompass/category/blog/" rel="tag" class="blog">Blog</a></div>
+	</div>
+</div>
+<div class="fl-module fl-module-separator fl-node-t43vdj6z7n2i" data-node="t43vdj6z7n2i">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-separator"></div>
+	</div>
+</div>
+<div class="fl-module fl-module-fl-post-navigation fl-node-trd3wn5czphq" data-node="trd3wn5czphq">
+	<div class="fl-module-content fl-node-content">
+		
+	<nav class="navigation post-navigation" aria-label="Posts">
+		<h2 class="screen-reader-text">Posts navigation</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="/celticcompass/silent-light/" rel="prev">&larr; “Silent Light”</a></div><div class="nav-next"><a href="/celticcompass/relaxing-into-god/" rel="next">“Relaxing Into God.” &rarr;</a></div></div>
+	</nav>	</div>
+</div>
+<div class="fl-module fl-module-fl-comments fl-node-c3fgt6489lki" data-node="c3fgt6489lki">
+	<div class="fl-module-content fl-node-content">
+			</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+</div><div class="uabb-js-breakpoint" style="display: none;"></div>
+	</div><!-- .fl-page-content -->
+	<footer class="fl-builder-content fl-builder-content-9287 fl-builder-global-templates-locked" data-post-id="9287" data-type="footer" itemscope="itemscope" itemtype="http://schema.org/WPFooter"><div class="fl-row fl-row-full-width fl-row-bg-color fl-node-5f46b8bb77a5a fl-row-default-height fl-row-align-center" data-node="5f46b8bb77a5a">
+	<div class="fl-row-content-wrap">
+		<div class="uabb-row-separator uabb-top-row-separator" >
+</div>
+						<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-5f46b8bb77c52 fl-col-group-equal-height fl-col-group-align-center" data-node="5f46b8bb77c52">
+			<div class="fl-col fl-node-5f46b8bb77c54 fl-col-bg-color fl-col-small" data-node="5f46b8bb77c54">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-pp-heading fl-node-5f46b8bb77c55" data-node="5f46b8bb77c55">
+	<div class="fl-module-content fl-node-content">
+		<div class="pp-heading-content">
+		<div class="pp-heading  pp-left">
+		
+		<h3 class="heading-title">
+
+			
+			<span class="title-text pp-primary-title">Ralph Patrick</span>
+
+			
+			
+		</h3>
+
+		
+	</div>
+
+	
+	</div>
+	</div>
+</div>
+<div class="fl-module fl-module-button fl-node-u32qhvaljb4t" data-node="u32qhvaljb4t">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-button-wrap fl-button-width-auto fl-button-left"><a href="/celticcompass/contact/" target="_self" class="fl-button"><span class="fl-button-text">Contact Us</span></a></div>	</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-5f46b8bb77c59 fl-col-bg-color fl-col-small" data-node="5f46b8bb77c59">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-pp-team fl-node-5f46b940c819a" data-node="5f46b940c819a">
+	<div class="fl-module-content fl-node-content">
+		<div class="pp-member-wrapper">
+        <div class="pp-member-content">
+		                    <h4 class="pp-member-name"></h4>
+                		        						    </div>
+</div>
+	</div>
+</div>
+</div>
+</div>
+			<div class="fl-col fl-node-5f46b8bb77c5c fl-col-bg-color fl-col-small" data-node="5f46b8bb77c5c">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-pp-image fl-node-5f46b8bb77c5b" data-node="5f46b8bb77c5b">
+	<div class="fl-module-content fl-node-content">
+		<div class="pp-photo-container">
+	<div class="pp-photo pp-photo-align-center pp-photo-align-responsive-default" itemscope itemtype="http://schema.org/ImageObject">
+		<div class="pp-photo-content">
+			<div class="pp-photo-content-inner">
+									<img loading="lazy" decoding="async" class="pp-photo-img wp-image-10852 size-full" src="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/06/The-Celtic-Compass-Logo_2-lines1.png" alt="The Celtic Compass Logo_2-lines(1)" itemprop="image" height="168" width="500" srcset="https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/06/The-Celtic-Compass-Logo_2-lines1.png 500w, https://lime-img.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/252/2024/06/The-Celtic-Compass-Logo_2-lines1-300x101.png 300w" sizes="auto, (max-width: 500px) 100vw, 500px" title="The Celtic Compass Logo_2-lines(1)"  />
+					<div class="pp-overlay-bg"></div>
+												</div>
+					</div>
+	</div>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+
+<div class="fl-col-group fl-node-5f46b8bb77c5f" data-node="5f46b8bb77c5f">
+			<div class="fl-col fl-node-5f46b8bb77c60 fl-col-bg-color" data-node="5f46b8bb77c60">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-pp-heading fl-node-5f46b8bb77c61" data-node="5f46b8bb77c61">
+	<div class="fl-module-content fl-node-content">
+		<div class="pp-heading-content">
+		<div class="pp-heading  pp-left">
+		
+		<h5 class="heading-title">
+
+			
+			<span class="title-text pp-primary-title"></span>
+
+			
+			
+		</h5>
+
+		
+	</div>
+
+	
+	</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+<div class="fl-row fl-row-full-width fl-row-bg-color fl-node-5ebc718ee1896 fl-row-default-height fl-row-align-center" data-node="5ebc718ee1896">
+	<div class="fl-row-content-wrap">
+		<div class="uabb-row-separator uabb-top-row-separator" >
+</div>
+						<div class="fl-row-content fl-row-fixed-width fl-node-content">
+		
+<div class="fl-col-group fl-node-5ebc718ee189b fl-col-group-equal-height fl-col-group-align-bottom" data-node="5ebc718ee189b">
+			<div class="fl-col fl-node-5ebc718ee189c fl-col-bg-color" data-node="5ebc718ee189c">
+	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-rich-text fl-node-5ebc718ee189d" data-node="5ebc718ee189d">
+	<div class="fl-module-content fl-node-content">
+		<div class="fl-rich-text">
+	<p style="text-align: center;">Copyright © 2026 Ralph Patrick All Rights Reserved.  Powered by <a title="WordPress Web Design" href="http://www.internetmediaconsultants.com" target="_blank" rel="noopener">Internet Media Consultants</a></p>
+</div>
+	</div>
+</div>
+</div>
+</div>
+	</div>
+		</div>
+	</div>
+</div>
+</footer><div class="uabb-js-breakpoint" style="display: none;"></div>	</div><!-- .fl-page -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/sites/252/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/business-child/*","/wp-content/themes/bb-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<a href="#" role="button" id="fl-to-top"><span class="sr-only">Scroll To Top</span><i class="fas fa-chevron-up" aria-hidden="true"></i></a><script id="wu-visits-counter-js-extra">
+var wu_visits_counter = {"ajaxurl":"https://thecelticcompass.com/wp-admin/admin-ajax.php","code":"06a0b7157d"};
+//# sourceURL=wu-visits-counter-js-extra
+</script>
+<script id="wu-visits-counter-js" src="https://thecelticcompass.com/wp-content/plugins/ultimate-multisite/assets/js/visits-counter.min.js"></script>
+<script id="imagesloaded-js" src="https://thecelticcompass.com/wp-content/plugins/bb-plugin/js/libs/jquery.imagesloaded.min.js"></script>
+<script id="jquery-throttle-js" src="https://thecelticcompass.com/wp-content/plugins/bb-plugin/js/libs/jquery.ba-throttle-debounce.min.js"></script>
+<script id="jquery-fitvids-js" src="https://thecelticcompass.com/wp-content/plugins/bb-plugin/js/libs/jquery.fitvids.min.js"></script>
+<script id="fl-builder-layout-bundle-02c251431f41646c73b14a77bec7ebbb-js" src="https://thecelticcompass.com/wp-content/uploads/sites/252/bb-plugin/cache/02c251431f41646c73b14a77bec7ebbb-layout-bundle.js"></script>
+<script id="jquery-magnificpopup-js" src="https://thecelticcompass.com/wp-content/plugins/bb-plugin/js/libs/jquery.magnificpopup.min.js"></script>
+<script id="bootstrap-4-js" src="https://thecelticcompass.com/wp-content/themes/bb-theme/js/bootstrap-4.min.js"></script>
+<script id="fl-automator-js-extra">
+var themeopts = {"medium_breakpoint":"992","mobile_breakpoint":"768","lightbox":"enabled","scrollTopPosition":"800"};
+//# sourceURL=fl-automator-js-extra
+</script>
+<script id="fl-automator-js" src="https://thecelticcompass.com/wp-content/themes/bb-theme/js/theme.min.js"></script>
+<chat-widget
+  location-id="zheNzHeNk3XO26eTQSgx"
+  style="--chat-widget-primary-color: #2D452F; --chat-widget-active-color:#2D452F ;--chat-widget-bubble-color: #2D452F ;"
+  prompt-msg="Hi there, have a question? Message us here." 
+  prompt-avatar="https://images.leadconnectorhq.com/image/f_webp/q_100/r_45/u_https://cdn.filesafe.space/locationPhotos%2FzheNzHeNk3XO26eTQSgx%2Fchat-widget-person?alt=media&token=1d615024-673a-44f1-851c-25f8a64c472c" 
+  agency-name="enVisionCloud" 
+  primary-color="#2D452F"
+  show-consent-checkbox="true" >
+</chat-widget>
+ <script
+  src="https://widgets.leadconnectorhq.com/loader.js" 
+  data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" >
+ </script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"e291f72aa87a4c768a84cdea063718fb","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
